@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This project is archived and no longer maintained (December 2026).**
+> It was built for Qwik 1 (`@builder.io/qwik`) and has not been tested with Qwik 2.
+> Version 1.0.1 stays on npm but will get no fixes.
+
 # Rough Notation Qwik (Wrapper)
 
 ![npm](https://img.shields.io/npm/v/qwik-rough-notation?style=for-the-badge)
